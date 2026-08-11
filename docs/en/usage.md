@@ -22,12 +22,14 @@ DenDen only sends and stores results. It does not make decisions for the AI assi
 
 Alarms are off by default. An AI assistant can use an alarm only when you explicitly ask for one or when a protected rule you created earlier applies.
 
+Reserve alarms for events that require immediate action, such as an exposed production credential, a breached spending limit, an active attack, a production outage, or a time-sensitive price condition you configured. Use quiet or standard notifications for routine completions and blocked work. When the assistant needs missing information or a decision, use a standard notification. DenDen is not meant to relay permission prompts for coding agents that already have the access they need.
+
 Stopping an alarm only silences the phone. It does not stop the AI assistant, terminal, or remote work.
 
 <table>
   <tr>
     <td align="center"><strong>Notifications and inbox history</strong><br><img src="../assets/screenshots/en/03-inbox.png" alt="DenDen inbox showing notifications from different tasks" width="320"></td>
-    <td align="center"><strong>Alarm for something that needs attention</strong><br><img src="../assets/screenshots/en/05-alarm.png" alt="DenDen alarm asking the user to confirm an action" width="320"></td>
+    <td align="center"><strong>Alarm for a critical event</strong><br><img src="../assets/screenshots/en/05-alarm.png" alt="DenDen alarm warning that cloud spending spiked 420 percent" width="320"></td>
   </tr>
 </table>
 
@@ -61,12 +63,12 @@ See [Add a phone](device-management.md#add-a-phone) for the complete procedure.
 
 ## Change the DenDen image
 
-Tell your AI assistant that you want to change the DenDen image. You can use the built-in image, generate a new one, or import a transparent PNG. The setup assistant shows a preview and sends the image to paired phones only after you approve it. Changing the image does not require pairing again.
+Tell your AI assistant that you want to change the DenDen image. You can use the built-in image, generate a new one, or import a transparent PNG. The setup assistant shows a preview and sends the image to paired phones only after you confirm it. Changing the image does not require pairing again.
 
 See [Change the DenDen image](preferences-and-backup.md#change-the-denden-image) for the complete procedure.
 
 ## Other everyday settings
 
-Tell your AI assistant when you want to change notification preferences, back up settings, update DenDen, or disable an old computer. The setup assistant checks the current state and waits for you to approve a change summary. See [Add and manage devices](device-management.md) and [Notifications, images, and backups](preferences-and-backup.md) for detailed steps.
+Tell your AI assistant when you want to change notification preferences, back up settings, update DenDen, or disable an old computer. The setup assistant checks the current state and waits for you to confirm the change summary. See [Add and manage devices](device-management.md) and [Notifications, images, and backups](preferences-and-backup.md) for detailed steps.
 
 Read the [CLI reference](cli.md) only when you need to build your own command-line integration.

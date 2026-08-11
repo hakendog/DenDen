@@ -22,7 +22,7 @@ If the selected location already contains different content, the setup assistant
 
 You can switch to the built-in image, generate a new image, generate one from your instructions, or import a transparent PNG at any time. Changing the image does not require phone pairing again.
 
-The setup assistant shows a preview first. After you approve it, the image is sent to paired phones. Each phone accepts the update separately, so you can finish an incomplete update later.
+The setup assistant shows a preview first. After you accept it, the image is sent to paired phones. Each phone accepts the update separately, so you can finish an incomplete update later.
 
 Before using an external image service, the setup assistant explains what it needs to upload. You can refuse and use the built-in image or a local image instead.
 
@@ -37,7 +37,7 @@ The general sender transfer package does not use a password. It is initially rea
 
 The general sender transfer package contains the shared least-privilege Google sender private key, private notification channel, and notification encryption key, so a new computer does not require another Google sign-in after import. Possession grants full sender authority. It does not contain the DenDen image-management key or notification history from the phone.
 
-Before importing, the setup assistant explains which content will be added or replaced. It writes the settings only after you approve, then separately asks whether to delete the transfer-package copy.
+Before importing, the setup assistant explains which content will be added or replaced. It writes the settings only after you confirm the import summary, then separately asks whether to delete the transfer-package copy.
 
 ## Update DenDen
 

@@ -18,7 +18,7 @@ Install DenDen and choose “Use local automation only” the first time you ope
 
 ### Receive notifications from a computer or AI assistant
 
-Install DenDen on Android and allow notifications, then give the official setup guide to an AI assistant that can operate your computer. After you approve the change summary, scan the DenDen pairing code and confirm that both the test notification and inbox entry appear.
+Install DenDen on Android and allow notifications, then give the official setup guide to an AI assistant that can operate your computer. After you confirm the change summary, scan the DenDen pairing code and confirm that both the test notification and inbox entry appear.
 
 [See the installation and first-time pairing steps](setup.md)
 

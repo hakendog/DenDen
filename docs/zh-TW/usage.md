@@ -22,12 +22,14 @@ DenDen 只負責傳送與保存結果，不會替 AI 助理做決定，也不會
 
 響鈴預設關閉。AI 助理只有在你當下明確要求，或事先設定的受保護規則符合時才能使用。
 
+響鈴應保留給需要立即處理的事件，例如正式環境憑證外洩、費用突破上限、正在發生的攻擊、正式服務中斷，或股票及其他價格到達你設定的條件。一般完成回報與工作受阻適合安靜通知或一般通知；需要補充資訊或做決定時，使用一般通知。DenDen 不以權限提示為使用情境，因為採完整存取的程式開發 Agent 通常已具備工作所需的權限。
+
 停止指定警報只會解除手機上的響鈴，不會停止 AI 助理、終端機或遠端工作。
 
 <table>
   <tr>
     <td align="center"><strong>一般通知與收件紀錄</strong><br><img src="../assets/screenshots/zh-TW/03-inbox.png" alt="DenDen 收件匣顯示不同工作的通知" width="320"></td>
-    <td align="center"><strong>需要立即處理時響鈴</strong><br><img src="../assets/screenshots/zh-TW/05-alarm.png" alt="DenDen 響鈴畫面要求使用者確認" width="320"></td>
+    <td align="center"><strong>重大事件持續響鈴</strong><br><img src="../assets/screenshots/zh-TW/05-alarm.png" alt="DenDen 響鈴警告雲端費用暴增 420%" width="320"></td>
   </tr>
 </table>
 

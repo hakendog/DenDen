@@ -59,6 +59,6 @@ Do not uninstall the old version or clear app data. Stop the update, confirm tha
 
 ## The DenDen appearance did not update
 
-Bring DenDen to the foreground and check for an appearance waiting for approval. A new image is applied only after you preview and accept it. If the transfer stopped, ask the setup assistant to resume the same image.
+Bring DenDen to the foreground and check for an appearance waiting for confirmation. A new image is applied only after you preview and accept it. If the transfer stopped, ask the setup assistant to resume the same image.
 
 Report security issues according to [SECURITY.md](../../SECURITY.md).

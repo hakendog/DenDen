@@ -6,7 +6,7 @@ After first-time pairing, ask your AI assistant to check settings, add a phone, 
 
 Ask the AI assistant to check DenDen when notifications stop arriving, the computer environment changes, or you are unsure whether setup is complete.
 
-The setup assistant first runs checks that do not change anything. It checks computer settings, the Google project, sender permission, and phone pairing. If a repair is needed, it explains the problem, proposed changes, and affected items, then waits for your approval.
+The setup assistant first runs checks that do not change anything. It checks computer settings, the Google project, sender permission, and phone pairing. If a repair is needed, it explains the problem, proposed changes, and affected items, then waits for your confirmation.
 
 A repair does not create a new project on its own or ask you to pair the phone again unless necessary. It sends another test notification afterward so you can confirm the result.
 
@@ -22,7 +22,7 @@ Each phone must allow notifications and confirm pairing. The setup assistant del
 
 Replace all pairing information only when someone else may have obtained the DenDen pairing code or pairing secrets. This is different from adding a phone.
 
-The setup assistant lists which phones and computers will be affected. After you approve, the old pairing information stops working and every phone you keep must scan the new DenDen pairing code.
+The setup assistant lists which phones and computers will be affected. After you confirm, the old pairing information stops working and every phone you keep must scan the new DenDen pairing code.
 
 Make sure those phones are available before you begin. The setup assistant sends a test notification after they are paired again.
 
@@ -54,7 +54,7 @@ Then follow these steps:
    ```
 
 5. Choose the transfer package. No password is required.
-6. Review the import project, paths, fingerprints, replacement status, and effect, then approve only if they are correct.
+6. Review the import project, paths, fingerprints, replacement status, and effect, then confirm only if they are correct.
 7. The setup assistant writes the shared key to a protected directory and verifies its least privilege without asking for a Google sign-in.
 8. Choose a daily notification policy, confirm the installation location, install the daily notification feature, and send a test notification.
 9. After a successful import, decide whether to delete the transfer-package copies on both computers. Ordinary deletion may leave recoverable storage traces.

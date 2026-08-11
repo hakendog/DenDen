@@ -1,7 +1,7 @@
 # DenDen
 
 <p align="center">
-  <img src="app/src/main/res/drawable-nodpi/denden_builtin_logo_transparent.png" alt="DenDen 角色圖示" width="160">
+  <a href="https://denden.tens.al"><img src="docs/assets/screenshots/en/readme-banner.png" alt="DenDen，重要時刻主動通知你。"></a>
 </p>
 
 <p align="center"><strong>不用守著螢幕，重要事項由 DenDen 通知你。</strong></p>
@@ -15,6 +15,8 @@
 DenDen 是一套 Android 通知系統，讓電腦、AI 助理與手機自動化在重要事項發生時通知你。
 
 你可以依情況選擇安靜通知、一般通知或響鈴。已成功送達的訊息會出現在 DenDen 收件匣，方便查看同一事項的紀錄。
+
+AI 助理需要你補充資訊或決定下一步時，適合使用一般通知。只有需要立即處理的事件才適合響鈴，例如正式環境秘密外洩、費用突破上限、正在發生的攻擊、正式服務中斷，或股票及其他價格到達你設定的條件。
 
 ## 特色
 
@@ -30,7 +32,7 @@ DenDen 是一套 Android 通知系統，讓電腦、AI 助理與手機自動化�
 <table>
   <tr>
     <td align="center"><strong>集中查看已收到的訊息</strong><br><img src="docs/assets/screenshots/zh-TW/03-inbox.png" alt="DenDen 收件匣顯示多項訊息" width="320"></td>
-    <td align="center"><strong>重要情況持續提醒</strong><br><img src="docs/assets/screenshots/zh-TW/05-alarm.png" alt="DenDen 響鈴畫面提醒使用者確認" width="320"></td>
+    <td align="center"><strong>重大事件持續響鈴</strong><br><img src="docs/assets/screenshots/zh-TW/05-alarm.png" alt="DenDen 響鈴警告雲端費用暴增 420%" width="320"></td>
   </tr>
   <tr>
     <td align="center"><strong>查看同一工作的完整紀錄</strong><br><img src="docs/assets/screenshots/zh-TW/04-channel-timeline.png" alt="DenDen 訊息頻道的完整紀錄" width="320"></td>
@@ -51,7 +53,7 @@ DenDen 是一套 Android 通知系統，讓電腦、AI 助理與手機自動化�
    ```
 
 4. AI 助理會檢查電腦環境，並在進行變更前顯示摘要。
-5. 確認摘要沒有問題後，同意 AI 助理繼續。
+5. 確認摘要沒有問題，讓 AI 助理開始設定。
 6. 使用手機掃描 AI 助理顯示的 DenDen 配對碼，再確認第一則測試通知。
 
 手機顯示測試通知，而且 DenDen 收件匣看得到同一則訊息，就代表設定完成。
@@ -93,15 +95,17 @@ Samsung Bixby 可以建立安靜通知、一般通知或響鈴提醒。Tasker �
 DenDen 不會自行執行工作或監控。你需要先設定電腦程式、AI 助理或自動化工具；完成設定後，它們才會在符合條件時透過 DenDen 通知你。
 
 - AI 助理完成報告、研究、程式修改或其他長時間工作。
-- AI 助理遇到登入、授權或選項，需要你回覆。
+- AI 助理缺少必要資訊，或需要你選擇下一步。
+- 正式環境的秘密、API 金鑰或憑證外洩。
 - Codex 使用額度重置，可以繼續執行工作。
 - 程式建置、測試或發布完成或失敗。
-- 網站、伺服器、API 或排程發生異常。
-- 雲端服務費用異常或接近預算上限。
+- 網站、伺服器、API 或排程中斷，或錯誤率異常升高。
+- 雲端服務費用暴增或到達預算上限。
+- 監控偵測到可疑流量、帳號遭入侵或其他正在發生的攻擊。
 - 股票、匯率或其他價格到達你設定的條件。
 - 商品補貨、價格下降或票券開始販售。
 - 備份、同步、下載、轉檔或批次工作完成或失敗。
-- 自動化偵測到帳號登入、服務中斷或其他需要確認的事件。
+- 自動化偵測到異常登入、服務中斷或其他需要確認的事件。
 - Bixby 或 Tasker 偵測到手機狀態及日常行程條件。
 
 ### 需要付費嗎？
