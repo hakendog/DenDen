@@ -94,9 +94,9 @@ denden setup --help
 - 日常技能：`skill-plan`、`skill-install`
 - 管理登入：`management-revoke-plan`、`management-revoke`
 
-一般發送轉移包未加密，包含共用 Google 發送私鑰；取得檔案即取得完整發送權限。匯入前必須執行 `import-plan sender`，再以 `--approved-digest <digest>` 執行 `import sender`。不同的現有設定預設拒絕覆寫；只有在共用發送身分已核准更換後，才加上 `--replace-existing true`。`brand` 備份仍使用密碼加密。
+一般發送轉移包未加密，包含共用 Google 發送私鑰；取得檔案即取得完整發送權限。匯入前必須執行 `import-plan sender`，再以 `--approved-digest <digest>` 執行 `import sender`。不同的現有設定預設拒絕覆寫；只有在確認更換共用發送身分後，才加上 `--replace-existing true`。`brand` 備份仍使用密碼加密。
 
-會修改 Google、配對、憑證、技能或外觀的命令，都必須先由對應的規劃命令產生摘要，再使用相同的 `--approved-digest` 執行。不要自行產生摘要值。
+會修改 Google、配對、憑證、技能或外觀的命令，都必須先由對應的規劃命令產生摘要；確認摘要後，再使用相同的 `--approved-digest` 執行。不要自行產生摘要值。
 
 安全的唯讀範例：
 

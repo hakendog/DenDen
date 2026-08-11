@@ -238,7 +238,7 @@
     <string name="brand_new_preview">New DenDen preview</string>
     <string name="brand_builtin_preview">Built-in DenDen preview</string>
     <string name="brand_restore_message">Your current custom appearance remains active until you confirm the restore.</string>
-    <string name="brand_apply_message">The appearance arrived intact. It will not replace the current version until you approve it.</string>
+    <string name="brand_apply_message">The appearance arrived intact. It will not replace the current version until you accept it.</string>
 
     <string name="notification_channel_messages">DenDen messages</string>
     <string name="notification_channel_messages_description">Agent work updates</string>

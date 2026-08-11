@@ -109,18 +109,18 @@ class MarketingScreenshotTest {
                 events = events
             )
             Shot.CHANNEL_TIMELINE -> ChannelTimelineScreen(
-                channelId = "release",
-                channelName = if (isEnglish) "Release work" else "發布工作",
+                channelId = "cloud-cost",
+                channelName = if (isEnglish) "Cloud cost alert" else "雲端費用警報",
                 events = events,
                 onBack = {}
             )
             Shot.ALARM -> AlarmScreen(
                 alarmActivationCount = 1,
                 payload = ActiveAlarmPayload(
-                    channelId = "release",
-                    channelName = if (isEnglish) "Release work" else "發布工作",
-                    title = if (isEnglish) "Your approval is needed" else "需要你的確認",
-                    message = if (isEnglish) "All checks passed. Confirm whether to continue." else "所有檢查已通過，請確認是否繼續。",
+                    channelId = "cloud-cost",
+                    channelName = if (isEnglish) "Cloud cost alert" else "雲端費用警報",
+                    title = if (isEnglish) "Cloud spend spiked 420%" else "雲端費用暴增 420%",
+                    message = if (isEnglish) "93% of today's budget was used in 15 minutes. Investigate now." else "今日預算的 93% 在 15 分鐘內用完，請立即檢查。",
                     eventId = "alarm-demo",
                     durationSeconds = 45
                 ),
@@ -131,16 +131,16 @@ class MarketingScreenshotTest {
 
     private fun sampleEvents(now: Long, isEnglish: Boolean): List<DenDenEvent> = if (isEnglish) {
         listOf(
-            event(1, "release", "Release work", "Release candidate is ready", "All 148 checks passed.", "notify", "notification", "delivered", now - 120_000, "[\"release\",\"verified\"]"),
-            event(2, "release", "Release work", "Security scan completed", "No high-risk issues found.", "quiet", "notification", "delivered", now - 900_000, "[\"security\"]"),
-            event(3, "release", "Release work", "Waiting for approval", "Your approval is needed for the next step.", "ring", "alarm", "stopped", now - 3_600_000, "[\"approval\"]"),
+            event(1, "cloud-cost", "Cloud cost alert", "Cloud spend spiked 420%", "93% of today's budget was used in 15 minutes. Investigate now.", "ring", "alarm", "stopped", now - 120_000, "[\"cloud\",\"budget\",\"critical\"]"),
+            event(2, "release", "Release work", "Release candidate is ready", "All 148 checks passed.", "notify", "notification", "delivered", now - 900_000, "[\"release\",\"verified\"]"),
+            event(3, "cloud-cost", "Cloud cost alert", "Spend spike stopped", "The runaway service has been paused.", "quiet", "notification", "delivered", now - 3_600_000, "[\"cloud\",\"resolved\"]"),
             event(4, "research", "Research summary", "Comparison report completed", "The summary with source links is ready.", "notify", "notification", "delivered", now - 240_000, "[\"research\"]")
         )
     } else {
         listOf(
-            event(1, "release", "發布工作", "候選版本已就緒", "全部 148 項檢查通過。", "notify", "notification", "delivered", now - 120_000, "[\"發布\",\"已驗證\"]"),
-            event(2, "release", "發布工作", "安全掃描完成", "未發現高風險問題。", "quiet", "notification", "delivered", now - 900_000, "[\"安全\"]"),
-            event(3, "release", "發布工作", "等待確認", "下一步需要你的同意。", "ring", "alarm", "stopped", now - 3_600_000, "[\"確認\"]"),
+            event(1, "cloud-cost", "雲端費用警報", "雲端費用暴增 420%", "今日預算的 93% 在 15 分鐘內用完，請立即檢查。", "ring", "alarm", "stopped", now - 120_000, "[\"雲端\",\"預算\",\"緊急\"]"),
+            event(2, "release", "發布工作", "候選版本已就緒", "全部 148 項檢查通過。", "notify", "notification", "delivered", now - 900_000, "[\"發布\",\"已驗證\"]"),
+            event(3, "cloud-cost", "雲端費用警報", "費用暴增已停止", "異常服務已暫停。", "quiet", "notification", "delivered", now - 3_600_000, "[\"雲端\",\"已處理\"]"),
             event(4, "research", "研究摘要", "比較報告已完成", "附來源連結的摘要已準備好。", "notify", "notification", "delivered", now - 240_000, "[\"研究\"]")
         )
     }

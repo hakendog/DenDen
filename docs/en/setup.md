@@ -1,8 +1,8 @@
 # Install and pair DenDen
 
-The DenDen setup assistant guides you through phone installation, computer setup, and first-time pairing. Important changes are shown in a summary and do not run until you approve them.
+The DenDen setup assistant guides you through phone installation, computer setup, and first-time pairing. Important changes are shown in a summary and do not run until you confirm them.
 
-You can tell the AI assistant to cancel at any time. Changes you have not approved will not run.
+You can tell the AI assistant to cancel at any time. Changes you have not confirmed will not run.
 
 ## Install DenDen on your phone
 
@@ -77,7 +77,7 @@ During installation, you can:
 - Import a transparent PNG image.
 - Use the default image and change it later.
 
-If an external image service needs to receive any material, the setup assistant tells you what will be uploaded and waits for your approval. Generated artwork uses a flat high-contrast background color that does not occur anywhere in the character. The assistant removes that background, verifies that both facial eyes and all other details remain intact, then composites the same transparent image onto white locally for review. Choosing to adopt that preview applies the same transparent artwork; it does not generate the image again.
+If an external image service needs to receive any material, the setup assistant tells you what will be uploaded and asks whether you want to continue. Generated artwork uses a flat high-contrast background color that does not occur anywhere in the character. The assistant removes that background, verifies that both facial eyes and all other details remain intact, then composites the same transparent image onto white locally for review. Choosing to adopt that preview applies the same transparent artwork; it does not generate the image again.
 
 ### 6. Review the setup summary
 
@@ -92,14 +92,14 @@ Before making changes, the AI assistant shows a complete summary that includes:
 Read the summary. If everything is correct, reply:
 
 ```text
-I approve
+Continue with this setup
 ```
 
-If anything is unclear or needs to change, ask the AI assistant to explain or update it before you approve.
+If anything is unclear or needs to change, ask the AI assistant to explain or update it before you confirm.
 
 ### 7. Complete computer setup
 
-After approval, the AI assistant creates or configures the project dedicated to DenDen and installs the shared least-privilege sender credential on this computer. It then removes the temporary Google administrative access used for setup. Daily notifications never receive that administrative access.
+After confirmation, the AI assistant creates or configures the project dedicated to DenDen and installs the shared least-privilege sender credential on this computer. It then removes the temporary Google administrative access used for setup. Daily notifications never receive that administrative access.
 
 If a step cannot be completed, the AI assistant stops and explains the problem. It does not report an incomplete setup as successful.
 

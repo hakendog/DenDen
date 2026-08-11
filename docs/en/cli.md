@@ -94,9 +94,9 @@ Public subcommands:
 - Daily skill: `skill-plan`, `skill-install`
 - Administrative sign-in: `management-revoke-plan`, `management-revoke`
 
-The general sender transfer package is unencrypted and contains the shared Google sender private key; possession grants full sender authority. Run `import-plan sender` before every import, then run `import sender` with its `--approved-digest <digest>`. Different existing settings are not overwritten by default; add `--replace-existing true` only after an approved shared-sender rotation. `brand` backups remain password-encrypted.
+The general sender transfer package is unencrypted and contains the shared Google sender private key; possession grants full sender authority. Run `import-plan sender` before every import, then run `import sender` with its `--approved-digest <digest>`. Different existing settings are not overwritten by default; add `--replace-existing true` only after you confirm a shared-sender rotation. `brand` backups remain password-encrypted.
 
-Commands that change Google resources, pairing, credentials, skills, or appearance require a summary from the matching planning command. Run them with the same `--approved-digest`. Do not generate a digest yourself.
+Commands that change Google resources, pairing, credentials, skills, or appearance require a summary from the matching planning command. After you confirm the summary, run the command with the same `--approved-digest`. Do not generate a digest yourself.
 
 A safe read-only example:
 

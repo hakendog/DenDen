@@ -43,6 +43,7 @@ const allowedPrefixes = [
   "cli/",
   "docs/assets/screenshots/en/",
   "docs/assets/screenshots/zh-TW/",
+  "docs/assets/video/",
   "docs/en/",
   "docs/zh-TW/",
   "gradle/wrapper/",
